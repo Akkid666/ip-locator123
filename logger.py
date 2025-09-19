@@ -4,7 +4,7 @@ import base64
 import requests
 
 app = Flask(__name__)
-DISCORD_WEBHOOK_URL = "https://discord.com/api/webhooks/1309069615720304710/eDA942h2neR0LEtp_PRNbT-keSdQDFNy7pYnK39fVuKTHRvWNsvr3bkE1u6kWQtm1Tbu"
+DISCORD_WEBHOOK_URL = "https://discord.com/api/webhooks/1402394195011964989/UJOSRg7CaoYO9DHWsbQHKSqBPnEuQet3gfmCNGLvUvz-U8KDDbfflHmbmyrcB9aO2sSy"
 
 def encode_url(original_url):
     encoded = base64.urlsafe_b64encode(original_url.encode()).decode()
